@@ -1,0 +1,38 @@
+{
+  "name": "planner-cli",
+  "version": "1.0.0",
+  "description": "CLI tool for managing Microsoft Planner tasks via Graph API",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "planner-cli": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "planner",
+    "microsoft-graph",
+    "cli",
+    "copilot-skill"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@azure/identity": "^4.6.0",
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "commander": "^13.1.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.9"
+  }
+}
